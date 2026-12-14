@@ -67,6 +67,11 @@ A host model can add its own transport schemes to the evaluation suite through t
 - Williamson, D. L. et al. (1992), J. Comput. Phys., 102, 211–224.
 - Lauritzen, P. H. et al. (2012), Geosci. Model Dev., 5, 887–901.
 
+## Citation
+
+Citation metadata are in `CITATION.cff` (GitHub: "Cite this repository"). Released versions are archived on Zenodo
+with a DOI.
+
 ## History and licence
 
 Developed in iLOVECLIM (ROADMAP steps 1 and 2 of the water isotope work, commit labels `wiso:<step>:<nnnn>`) and

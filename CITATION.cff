@@ -1,0 +1,34 @@
+# Citation metadata for fvtrans (Citation File Format 1.2.0). Read by GitHub ("Cite this repository") and by Zenodo
+# when a GitHub release is archived. 
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+title: "fvtrans: finite-volume flux-form semi-Lagrangian tracer transport on a Gaussian grid"
+version: "v1.0.2"
+date-released: "2026-12-14" 
+license: Apache-2.0
+repository-code: "https://github.com/FRATRES-E/fvtrans"
+authors:
+  - family-names: "Roche"
+    given-names: "Didier M."
+    orcid: "https://orcid.org/0000-0001-6272-9428" 
+    affiliation: "Laboratoire des Sciences du Climat et de lEnvironnement (LSCE), CEA, CNRS, UVSQ, Université Paris-Saclay, Gif-sur-Yvette, France ; Institut Pierre-Simon Laplace (IPSL), Université de Versailles Saint-Quentin en Yvelines, Guyancourt, France"
+abstract: >-
+  fvtrans is a Fortran 2008 library for conservative, positivity-preserving transport of tracers on a global
+  Gaussian latitude-longitude grid. It implements the flux-form semi-Lagrangian scheme of Lin and Rood (1996), in the
+  form of Putman and Lin (2007), with PPM or van Leer reconstructions, a conservative positivity fix, and a ratio mode
+  in which tracers are carried as ratios on the fluxes of a carrier (bounded with a Zalesak flux-corrected limiter).
+  Face fluxes can be computed exactly from the spectral stream function and velocity potential of a spectral model.
+  The library has no external dependency; its tests include the Williamson et al. (1992) and Lauritzen et al. (2012)
+  test cases. It was developed for the water vapour and water isotopologues of the ECBilt atmosphere in the iLOVECLIM
+  Earth system model, with the assistance of Claude (Anthropic).
+keywords:
+  - "finite volume"
+  - "flux-form semi-Lagrangian"
+  - "tracer transport"
+  - "Gaussian grid"
+  - "water isotopes"
+  - "climate model"
+  - "iLOVECLIM"
+  - "ECBilt"
+  - "Fortran"
