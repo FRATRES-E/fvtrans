@@ -88,7 +88,7 @@
           enddo
           call chk(nf90_put_att(ncid, NF90_GLOBAL, 'Conventions', 'CF-1.8'))
           call chk(nf90_put_att(ncid, NF90_GLOBAL, 'title', title))
-          call chk(nf90_put_att(ncid, NF90_GLOBAL, 'source', 'tools/src/fvtrans_tests/fvt_suite (iLOVECLIM)'))
+          call chk(nf90_put_att(ncid, NF90_GLOBAL, 'source', 'fvtrans/tests/fvt_suite'))
           call chk(nf90_enddef(ncid))
 
           call chk(nf90_put_var(ncid, vlon, g%lon*rad2deg))

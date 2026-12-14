@@ -34,7 +34,7 @@
 !!         q_y = [q A + Y-fluxes(q)] / [A + Y-volume fluxes]          (advective inner update, keeps constants)
 !!         q_x = idem in x
 !!         q_new = q + X-divergence(q + (q_y - q)/2) + Y-divergence(q + (q_x - q)/2)
-!!     i.e. Lin and Rood (1996), with the inner updates in the advective form of the FV3 dynamical core (to verify)
+!!     i.e. Putman and Lin (2007), eqs. 16–18
 !!     (division by the updated volume, no subtraction of a divergence term). Exactly conservative (flux form).
 !!
 !!     Positivity: for the limited schemes (all but unlimited PPM), where the outer update would make a cell negative its
